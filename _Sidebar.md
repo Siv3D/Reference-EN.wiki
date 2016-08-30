@@ -1,4 +1,4 @@
-### Siv3D について
+### Siv3D
 * [Home](https://github.com/Siv3D/Reference-EN/wiki)
 * [主な機能](https://github.com/Siv3D/Reference-JP/wiki/主な機能) :sparkles:
 * [動作環境](https://github.com/Siv3D/Reference-JP/wiki/動作環境)
@@ -15,12 +15,12 @@
 * [数字で見る Siv3D](https://github.com/Siv3D/Reference-JP/wiki/数字で見る-Siv3D)
 * [リファレンスの修正・寄稿](https://github.com/Siv3D/Reference-JP/wiki/リファレンスの修正・寄稿)
 
-### サポート
+### Support
 * [ユーザ助け合い所](http://siv3d.jp/bbs/patio.cgi)
 * [Slack](https://github.com/Siv3D/Reference-JP/wiki/Slack)
 * [開発者への連絡先](https://github.com/Siv3D/Reference-JP/wiki/開発者への連絡先)
 
-### [入門チュートリアル](https://github.com/Siv3D/Reference-JP/wiki/入門チュートリアル)
+### [Tutorials](https://github.com/Siv3D/Reference-JP/wiki/入門チュートリアル)
 1. [Siv3D の基本](https://github.com/Siv3D/Reference-JP/wiki/Siv3D%E3%81%AE%E5%9F%BA%E6%9C%AC)
 1. [図形を描く](https://github.com/Siv3D/Reference-JP/wiki/%E5%9B%B3%E5%BD%A2%E3%82%92%E6%8F%8F%E3%81%8F)
 1. [テクスチャを描く](https://github.com/Siv3D/Reference-JP/wiki/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%82%92%E6%8F%8F%E3%81%8F)
