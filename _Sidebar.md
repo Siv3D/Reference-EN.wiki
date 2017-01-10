@@ -1,26 +1,26 @@
-### Siv3D
-* [Home](https://github.com/Siv3D/Reference-EN/wiki)
-* [主な機能](https://github.com/Siv3D/Reference-JP/wiki/主な機能) :sparkles:
+### Siv3D について
+* [Home](https://github.com/Siv3D/Reference-JP/wiki)
+* [How to Install](https://github.com/Siv3D/Reference-EN/wiki/Downloads)
+* [主な機能](https://github.com/Siv3D/Reference-JP/wiki/主な機能)
 * [動作環境](https://github.com/Siv3D/Reference-JP/wiki/動作環境)
 * [ライセンス](https://github.com/Siv3D/Reference-JP/wiki/ライセンス)
-* [ダウンロードとインストール](https://github.com/Siv3D/Reference-JP/wiki/ダウンロードとインストール) :sparkles:
 * [よくある質問](https://github.com/Siv3D/Reference-JP/wiki/よくある質問)
 * [ギャラリー](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー)
-* [Siv3D Game Jam](http://siv3d-gamejam.hatenablog.com/entry/start)
 * [イベント](https://github.com/Siv3D/Reference-JP/wiki/イベント)
-* [ロゴ](https://github.com/Siv3D/Reference-JP/wiki/ロゴ)
 * [マスコットキャラクター](https://github.com/Siv3D/Reference-JP/wiki/マスコットキャラクター)
-* [更新履歴](https://github.com/Siv3D/Reference-JP/wiki/更新履歴) :sparkles:
-* [最新版の新機能サンプル](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-August-2016-の新機能サンプル) :sparkles:
+* [更新履歴](https://github.com/Siv3D/Reference-JP/wiki/更新履歴)
+* [次期バージョン](https://github.com/Siv3D/Reference-JP/wiki/WorkInProgress)
+* [最新版の新機能サンプル](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-August-2016-の新機能サンプル)
 * [数字で見る Siv3D](https://github.com/Siv3D/Reference-JP/wiki/数字で見る-Siv3D)
 * [リファレンスの修正・寄稿](https://github.com/Siv3D/Reference-JP/wiki/リファレンスの修正・寄稿)
+* [Donations](https://github.com/Siv3D/Reference-JP/wiki/Donations)
 
-### Support
+### サポート
 * [ユーザ助け合い所](http://siv3d.jp/bbs/patio.cgi)
 * [Slack](https://github.com/Siv3D/Reference-JP/wiki/Slack)
 * [開発者への連絡先](https://github.com/Siv3D/Reference-JP/wiki/開発者への連絡先)
 
-### [Tutorials](https://github.com/Siv3D/Reference-JP/wiki/入門チュートリアル)
+### [入門チュートリアル](https://github.com/Siv3D/Reference-JP/wiki/入門チュートリアル)
 1. [Siv3D の基本](https://github.com/Siv3D/Reference-JP/wiki/Siv3D%E3%81%AE%E5%9F%BA%E6%9C%AC)
 1. [図形を描く](https://github.com/Siv3D/Reference-JP/wiki/%E5%9B%B3%E5%BD%A2%E3%82%92%E6%8F%8F%E3%81%8F)
 1. [テクスチャを描く](https://github.com/Siv3D/Reference-JP/wiki/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%82%92%E6%8F%8F%E3%81%8F)
@@ -57,8 +57,8 @@
 
 ### リファレンス
 * [索引](https://github.com/Siv3D/Reference-JP/wiki/モジュール一覧)
-* [逆引きリファレンス(準備中)](https://github.com/Siv3D/Reference-JP/wiki/逆引きリファレンス)
-* [未分類リファレンス(準備中)](https://github.com/Siv3D/Reference-JP/wiki/未分類リファレンス)
+* [主要関数リファレンス(作成中)](https://github.com/Siv3D/Reference-JP/wiki/主要関数リファレンス)
+* [未分類リファレンス](https://github.com/Siv3D/Reference-JP/wiki/未分類リファレンス)
 
 ### [学習コース](https://github.com/Siv3D/Reference-JP/wiki/%E5%AD%A6%E7%BF%92%E3%82%B3%E3%83%BC%E3%82%B9)
 * [アプリランチャーを作ろう](http://qiita.com/Reputeless/items/e53d0fd2672eee27754a)
@@ -66,12 +66,28 @@
 * [横スクロールゲームを作ろう](https://github.com/Siv3D/Reference-JP/wiki/横スクロールゲームを作ろう)
 * [ドット絵エディタを作ろう](http://qiita.com/voidProc/items/39139b2281ec4c5908c4)
 * [シーン遷移をサポートする SceneManager の使い方](http://qiita.com/hamukun8686/items/4620d630b538c78a6e02)
+* [Siv3D ミニサンプル集](https://github.com/voidproc/siv3d_examples)
+* [タスクシステムを使う](http://qiita.com/Rinifisu/items/945b1a6972760a55c2fe)
 
 ### 表現テクニック集
 * [テキスト表示](https://github.com/Siv3D/Reference-JP/wiki/テキスト表示)
 * [イージング](https://github.com/Siv3D/Reference-JP/wiki/イージング)
 * [ポーズと終了](https://github.com/Siv3D/Reference-JP/wiki/ポーズと終了)
 * [音楽再生](https://github.com/Siv3D/Reference-JP/wiki/音楽再生)
+* [エフェクト](https://github.com/Siv3D/Reference-JP/wiki/エフェクト)
+* [マウスで円をつかんで動かす](https://github.com/Siv3D/Reference-JP/wiki/マウスで円をつかんで動かす) :sparkles: 
+* [名前入力画面](https://github.com/Siv3D/Reference-JP/wiki/名前入力画面) :sparkles: 
+* [忙しい人のためのゲームひな形](http://qiita.com/Reputeless/items/7701bfc5777560bb15bf) :sparkles:
+
+### 入出力デバイス
+* [Tobii EyeX](https://github.com/Siv3D/Reference-JP/wiki/Tobii-EyeX)
+* [ペンタブレット](https://github.com/Siv3D/Reference-JP/wiki/ペンタブレット)
+* [マルチタッチ](https://github.com/Siv3D/Reference-JP/wiki/マルチタッチ)
+* [Xbox 360コントローラー](https://github.com/Siv3D/Reference-JP/wiki/Xbox 360コントローラー)
+* [ゲームパッド](https://github.com/Siv3D/Reference-JP/wiki/ゲームパッド)
+* [Leap Motion](https://github.com/Siv3D/Reference-JP/wiki/Leap Motion)
+* [Kinect v1](https://github.com/Siv3D/Reference-JP/wiki/Kinect v1)
+* [Kinect v2](https://github.com/Siv3D/Reference-JP/wiki/Kinect v2)
 
 ### [サンプル](https://github.com/Siv3D/Reference-JP/wiki/サンプル)
 * [スケッチ](https://github.com/Siv3D/Reference-JP/wiki/スケッチ)
@@ -90,7 +106,6 @@
 * [シーン管理](https://github.com/Siv3D/Reference-JP/wiki/シーン管理)
 * [地球](https://github.com/Siv3D/Reference-JP/wiki/地球)
 * [3Dシーン](https://github.com/Siv3D/Reference-JP/wiki/3Dシーン)
-* [Leap Motion](https://github.com/Siv3D/Reference-JP/wiki/Leap Motion)
 * [3D交差判定](https://github.com/Siv3D/Reference-JP/wiki/3D交差判定)
 * [Wooden Mirror](https://github.com/Siv3D/Reference-JP/wiki/Wooden Mirror)
 * [シューティングゲーム](https://github.com/Siv3D/Reference-JP/wiki/シューティングゲーム)
@@ -121,17 +136,17 @@
 * [電卓](https://github.com/Siv3D/Reference-JP/wiki/電卓)
 * [手書き文字認識](https://github.com/Siv3D/Reference-JP/wiki/手書き文字認識)
 * [顔検出](https://github.com/Siv3D/Reference-JP/wiki/顔検出)
-* [Xbox 360コントローラー](https://github.com/Siv3D/Reference-JP/wiki/Xbox 360コントローラー)
-* [Kinect v1](https://github.com/Siv3D/Reference-JP/wiki/Kinect v1)
-* [Kinect v2](https://github.com/Siv3D/Reference-JP/wiki/Kinect v2)
 * [音声合成](https://github.com/Siv3D/Reference-JP/wiki/音声合成)
-* [Image to PhysicsBody](https://github.com/Siv3D/Reference-JP/wiki/Image-to-PhysicsBody) :sparkles:
+* [Image to PhysicsBody](https://github.com/Siv3D/Reference-JP/wiki/Image-to-PhysicsBody)
 
 ### 開発のヒント
+* [文字コード変換](https://github.com/Siv3D/Reference-JP/wiki/文字コード変換)
 * [色の表現](https://github.com/Siv3D/Reference-JP/wiki/色の表現)
 * [スプラッシュウィンドウ](https://github.com/Siv3D/Reference-JP/wiki/スプラッシュウィンドウ)
 * [ファイルの埋め込み](https://github.com/Siv3D/Reference-JP/wiki/ファイルの埋め込み)
 * [他のアプリとの連係](https://github.com/Siv3D/Reference-JP/wiki/他のアプリとの連係)
+* [アドオン](https://github.com/Siv3D/Reference-JP/wiki/アドオン)
+* [Siv3D 用の .gitignore](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-用の-.gitignore)
 
 <details>
 <summary>管理用</summary>
