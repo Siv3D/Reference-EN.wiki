@@ -1,5 +1,5 @@
 ### Siv3D について
-* [Home](https://github.com/Siv3D/Reference-JP/wiki)
+* [Home](https://github.com/Siv3D/Reference-EN/wiki)
 * [How to Install](https://github.com/Siv3D/Reference-EN/wiki/Downloads)
 * [主な機能](https://github.com/Siv3D/Reference-JP/wiki/主な機能)
 * [動作環境](https://github.com/Siv3D/Reference-JP/wiki/動作環境)
