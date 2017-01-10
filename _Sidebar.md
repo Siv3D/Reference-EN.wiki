@@ -4,7 +4,7 @@
 * [Home](https://github.com/Siv3D/Reference-EN/wiki)
 * [How to Install](https://github.com/Siv3D/Reference-EN/wiki/Downloads)
 * [Features](https://github.com/Siv3D/Reference-JP/wiki/主な機能)
-* [Environment](https://github.com/Siv3D/Reference-JP/wiki/動作環境)
+* [Environment](https://github.com/Siv3D/Reference-EN/wiki/Environment)
 * [License](https://github.com/Siv3D/Reference-JP/wiki/ライセンス)
 * [FAQ](https://github.com/Siv3D/Reference-JP/wiki/よくある質問)
 * [Gallery](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー)
