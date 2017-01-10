@@ -34,9 +34,9 @@ void Main()
 	}
 }
 ```
-Congrats！ You have made your very first Siv3D program. :satisfied:  
+Congrats! You have made your very first Siv3D program. :satisfied:  
 
 
 #### :recycle: How to Uninstall
-In order to remove Siv3D from your computer, コントロールパネルの「プログラムのアンインストール」から該当バージョンをアンインストールします
+Siv3D can be uninstalled by "Uninstall" in the Control Panel.
 
