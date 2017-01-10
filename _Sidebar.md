@@ -1,3 +1,5 @@
+[:jp: 日本語](https://github.com/Siv3D/Reference-JP/wiki)
+
 ### Siv3D について
 * [Home](https://github.com/Siv3D/Reference-EN/wiki)
 * [How to Install](https://github.com/Siv3D/Reference-EN/wiki/Downloads)
