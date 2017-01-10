@@ -17,7 +17,7 @@
 * [リファレンスの修正・寄稿](https://github.com/Siv3D/Reference-JP/wiki/リファレンスの修正・寄稿)
 * [Donations](https://github.com/Siv3D/Reference-JP/wiki/Donations)
 
-### サポート
+### Support
 * [Support BBS](http://siv3d.jp/bbs/patio.cgi)
 * [Slack](https://github.com/Siv3D/Reference-JP/wiki/Slack)
 * [Contact](https://github.com/Siv3D/Reference-JP/wiki/開発者への連絡先)
