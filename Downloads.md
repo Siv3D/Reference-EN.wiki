@@ -5,7 +5,7 @@
 管理者権限が不要な手動セットアップ Package や旧バージョンは [こちら](https://github.com/Siv3D/Reference-JP/wiki/ダウンロードとインストール(手動セットアップ))
 
 ## 1. Install Siv3D
-- Run Siv3D Package INstaller  
+- Run Siv3D Package Installer  
 - After installation, Press "Finish", and reboot your computer  
 
   <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/Installer-1.png?raw=true" width="399" height="296">
