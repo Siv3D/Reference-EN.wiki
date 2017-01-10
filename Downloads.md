@@ -6,7 +6,7 @@
 
 ## 1. Install Siv3D
 - Run Siv3D Package Installer  
-- After installation, Press "Finish", and reboot your computer  
+- Press "Finish", and reboot your computer  
 
   <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/Installer-1.png?raw=true" width="399" height="296">
 
