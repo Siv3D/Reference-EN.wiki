@@ -34,10 +34,10 @@ void Main()
 	}
 }
 ```
-おめでとうございます！最初の Siv3D プログラムが動きました :satisfied:  
+Congrats！ You have made your very first Siv3D program. :satisfied:  
 
 
-#### :recycle: アンインストール方法
+#### :recycle: How to Uninstall
 Siv3D をパソコンから削除するには
 - Siv3D August 2016 以降は、コントロールパネルの「プログラムのアンインストール」から該当バージョンをアンインストールします
-- それ以前のバージョンでは、Siv3D Package フォルダにある Siv3D_Uninstall.wsf スクリプトを実行します
+
