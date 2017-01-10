@@ -3,13 +3,13 @@
 ### Siv3D について
 * [Home](https://github.com/Siv3D/Reference-EN/wiki)
 * [How to Install](https://github.com/Siv3D/Reference-EN/wiki/Downloads)
-* [主な機能](https://github.com/Siv3D/Reference-JP/wiki/主な機能)
+* [Features](https://github.com/Siv3D/Reference-JP/wiki/主な機能)
 * [動作環境](https://github.com/Siv3D/Reference-JP/wiki/動作環境)
-* [ライセンス](https://github.com/Siv3D/Reference-JP/wiki/ライセンス)
-* [よくある質問](https://github.com/Siv3D/Reference-JP/wiki/よくある質問)
-* [ギャラリー](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー)
+* [License](https://github.com/Siv3D/Reference-JP/wiki/ライセンス)
+* [FAQ](https://github.com/Siv3D/Reference-JP/wiki/よくある質問)
+* [Gallery](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー)
 * [イベント](https://github.com/Siv3D/Reference-JP/wiki/イベント)
-* [マスコットキャラクター](https://github.com/Siv3D/Reference-JP/wiki/マスコットキャラクター)
+* [Mascot](https://github.com/Siv3D/Reference-JP/wiki/マスコットキャラクター)
 * [更新履歴](https://github.com/Siv3D/Reference-JP/wiki/更新履歴)
 * [次期バージョン](https://github.com/Siv3D/Reference-JP/wiki/WorkInProgress)
 * [最新版の新機能サンプル](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-August-2016-の新機能サンプル)
@@ -18,11 +18,11 @@
 * [Donations](https://github.com/Siv3D/Reference-JP/wiki/Donations)
 
 ### サポート
-* [ユーザ助け合い所](http://siv3d.jp/bbs/patio.cgi)
+* [Support BBS](http://siv3d.jp/bbs/patio.cgi)
 * [Slack](https://github.com/Siv3D/Reference-JP/wiki/Slack)
-* [開発者への連絡先](https://github.com/Siv3D/Reference-JP/wiki/開発者への連絡先)
+* [Contact](https://github.com/Siv3D/Reference-JP/wiki/開発者への連絡先)
 
-### [入門チュートリアル](https://github.com/Siv3D/Reference-JP/wiki/入門チュートリアル)
+### [Tutorials](https://github.com/Siv3D/Reference-JP/wiki/入門チュートリアル)
 1. [Siv3D の基本](https://github.com/Siv3D/Reference-JP/wiki/Siv3D%E3%81%AE%E5%9F%BA%E6%9C%AC)
 1. [図形を描く](https://github.com/Siv3D/Reference-JP/wiki/%E5%9B%B3%E5%BD%A2%E3%82%92%E6%8F%8F%E3%81%8F)
 1. [テクスチャを描く](https://github.com/Siv3D/Reference-JP/wiki/%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3%E3%82%92%E6%8F%8F%E3%81%8F)
@@ -57,7 +57,7 @@
 1. [アプリケーションの公開](https://github.com/Siv3D/Reference-JP/wiki/%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%85%AC%E9%96%8B)
 1. [さらに学ぶには](https://github.com/Siv3D/Reference-JP/wiki/%E3%81%95%E3%82%89%E3%81%AB%E5%AD%A6%E3%81%B6%E3%81%AB%E3%81%AF)
 
-### リファレンス
+### Reference
 * [索引](https://github.com/Siv3D/Reference-JP/wiki/モジュール一覧)
 * [主要関数リファレンス(作成中)](https://github.com/Siv3D/Reference-JP/wiki/主要関数リファレンス)
 * [未分類リファレンス](https://github.com/Siv3D/Reference-JP/wiki/未分類リファレンス)
