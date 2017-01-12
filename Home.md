@@ -1,7 +1,7 @@
 ## A free C++ library for games and interactive media
 **Siv3D** is a C++ library for games and interactive media. It supports many input devices such as Kinect, Leap Motion, webcams and microphones, and complex interactions can be coded in a few lines.
 
-## すぐに、なんでも、新しく  
+## Soon, Modern, Anything  
 アプリケーション開発を楽しむための最良のツールです。
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/Feature-1.png?raw=true" width="231" height="238" align="left">
