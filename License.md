@@ -1,4 +1,4 @@
 **Siv3D** is distributed under the MIT License.  
-また、**Siv3D が使用するサードパーティライブラリ**にはそれぞれのライセンスが適用されますが、商用利用の制限やソースコードの公開を義務付けるものではありません。  
+Third-party libraries used by Siv3D are subject to respective licenses, but they do not obligate the restriction of commercial use or the release of source code.
 
-Siv3D と Siv3D が使用するサードパーティライブラリのライセンス表記はアプリケーションの実行時に自動的にログファイルに出力されます。したがって、ユーザが Siv3D を構成する各ライブラリのライセンスを記述する必要はありません。
+The license notations of the third party library used by Siv3D and Siv3D are automatically output to the log file when the application is executed. Therefore, it is not necessary for the user to describe the license of each library used by Siv3D.
