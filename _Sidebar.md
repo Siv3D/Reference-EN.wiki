@@ -8,13 +8,13 @@
 * [License](https://github.com/Siv3D/Reference-EN/wiki/License)
 * [FAQ](https://github.com/Siv3D/Reference-JP/wiki/よくある質問)
 * [Gallery](https://github.com/Siv3D/Reference-JP/wiki/ギャラリー)
-* [イベント](https://github.com/Siv3D/Reference-JP/wiki/イベント)
+* [Events](https://github.com/Siv3D/Reference-JP/wiki/イベント)
 * [Mascot](https://github.com/Siv3D/Reference-JP/wiki/マスコットキャラクター)
 * [Change Log](https://github.com/Siv3D/Reference-JP/wiki/更新履歴)
 * [Next Version](https://github.com/Siv3D/Reference-JP/wiki/WorkInProgress)
 * [最新版の新機能サンプル](https://github.com/Siv3D/Reference-JP/wiki/Siv3D-August-2016-の新機能サンプル)
 * [数字で見る Siv3D](https://github.com/Siv3D/Reference-JP/wiki/数字で見る-Siv3D)
-* [リファレンスの修正・寄稿](https://github.com/Siv3D/Reference-JP/wiki/リファレンスの修正・寄稿)
+* [Contribution](https://github.com/Siv3D/Reference-JP/wiki/リファレンスの修正・寄稿)
 * [Donations](https://github.com/Siv3D/Reference-JP/wiki/Donations)
 
 ### Supports
@@ -58,7 +58,7 @@
 1. [Learn More](https://github.com/Siv3D/Reference-JP/wiki/%E3%81%95%E3%82%89%E3%81%AB%E5%AD%A6%E3%81%B6%E3%81%AB%E3%81%AF)
 
 ### Reference
-* [索引](https://github.com/Siv3D/Reference-JP/wiki/モジュール一覧)
+* [Index](https://github.com/Siv3D/Reference-JP/wiki/モジュール一覧)
 * [主要関数リファレンス(作成中)](https://github.com/Siv3D/Reference-JP/wiki/主要関数リファレンス)
 * [未分類リファレンス](https://github.com/Siv3D/Reference-JP/wiki/未分類リファレンス)
 
@@ -81,7 +81,7 @@
 * [名前入力画面](https://github.com/Siv3D/Reference-JP/wiki/名前入力画面) :sparkles: 
 * [忙しい人のためのゲームひな形](http://qiita.com/Reputeless/items/7701bfc5777560bb15bf) :sparkles:
 
-### 入出力デバイス
+### Human Interface Devices
 * [Tobii EyeX](https://github.com/Siv3D/Reference-JP/wiki/Tobii-EyeX)
 * [ペンタブレット](https://github.com/Siv3D/Reference-JP/wiki/ペンタブレット)
 * [マルチタッチ](https://github.com/Siv3D/Reference-JP/wiki/マルチタッチ)
