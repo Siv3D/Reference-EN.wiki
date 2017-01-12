@@ -1,31 +1,31 @@
 ## A free C++ library for games and interactive media
 **Siv3D** is a C++ library for games and interactive media. It supports many input devices such as Kinect, Leap Motion, webcams and microphones, and complex interactions can be coded in a few lines.
 
-## Soon, Modern, Anything  
-アプリケーション開発を楽しむための最良のツールです。
+## Small, Modern, Functional
+The best tool to enjoy application development.
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/Feature-1.png?raw=true" width="231" height="238" align="left">
-<br><h3>短いコード</h3>
+<br><h3>SMALL CODE</h3>
 数行～数十行のコードでインタラクティブなアプリケーションを開発できます。短時間で結果が得られるため、大学や専門学校のプログラミング教育でも活用されています。<br clear="left">
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/Feature-2.png?raw=true" width="231" height="238" align="left">
-<br><h3>音や画像を扱う豊富な機能</h3>
+<br><h3>IMAGE & AUDIO PROCESSING</h3>
 音楽の再生や画像の表示、テンポやピッチの変更、波形編集、画像加工、AR マーカーの検出、Twitter への画像投稿といった様々な処理を易しいコードで実現します。<br clear="left">
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/Feature-3.png?raw=true" width="231" height="238" align="left">
-<br><h3>10 種類以上の入力機器</h3>
+<br><h3>SUPPORTS 10+ INPUT DEVICES</h3>
 Kinect, Leap Motion, マイク、Web カメラ、ペンタブ、ゲームコントローラ、マルチタッチ、Arduino など、10 種類以上の入力機器を、2, 3 行のコードの追加で活用できます。<br clear="left">
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/Feature-4.png?raw=true" width="231" height="238" align="left">
-<br><h3>最新の C++ 規格</h3>
+<br><h3>STATE OF THE ART C++</h3>
 すべてのコードが最新の C++11/14 規格で書かれているため、Siv3D を使うことで新しい C++ の書き方を学習できます。(最新の C++ について知りたい方は [こちら](http://www.slideshare.net/Reputeless/c11c14))<br clear="left">
 
 
-## 完成への最短距離  
+## The shortest distance to complete the work  
 洗練されたコードで、あらゆるアイデアを明快に表現します。
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top1.gif?raw=true" width="320" height="240" align="left">
-図形と文字<br clear="left">
+Shape and text<br clear="left">
 ```cpp
 # include <Siv3D.hpp>
 
@@ -43,7 +43,7 @@ void Main()
 ```
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top2.gif?raw=true" width="320" height="240" align="left">
-ペイント<br clear="left">
+Paint<br clear="left">
 ```cpp
 # include <Siv3D.hpp>
 
@@ -68,7 +68,7 @@ void Main()
 ```
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top3.gif?raw=true" width="320" height="240" align="left">
-ブロックくずし<br clear="left">
+Breakout<br clear="left">
 ```cpp
 # include <Siv3D.hpp>
 
@@ -130,7 +130,7 @@ void Main()
 ```
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top4.gif?raw=true" width="320" height="240" align="left">
-対象定規<br clear="left">
+Kaleidoscope<br clear="left">
 ```cpp
 # include <Siv3D.hpp>
 
@@ -175,8 +175,8 @@ void Main()
 ```
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top5.gif?raw=true" width="320" height="240" align="left">
-イラストから顔を検出<br clear="left">
-イラスト提供: [古古米](http://www.pixiv.net/member.php?id=583587) さん
+Face detection<br clear="left">
+Illustration by [古古米](http://www.pixiv.net/member.php?id=583587) さん
 ```cpp
 # include <Siv3D.hpp>
 
@@ -213,7 +213,7 @@ void Main()
 ```
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top6.gif?raw=true" width="320" height="240" align="left">
-オーディオスペクトラム<br clear="left">
+Audio spectrum<br clear="left">
 ```cpp
 # include <Siv3D.hpp>
 
@@ -277,7 +277,7 @@ void Main()
 ```
 
 <img src="https://github.com/Siv3D/Reference-JP/blob/master/resource/siv3d/top8.gif?raw=true" width="320" height="240" align="left">
-地球<br clear="left">
+Earth<br clear="left">
 ```cpp
 # include <Siv3D.hpp>
 
