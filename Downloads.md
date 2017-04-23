@@ -1,8 +1,9 @@
 <h2><img src="https://github.com/Siv3D/OpenSiv3D/blob/master/doc/siv3d_icon_48.png?raw=true" align="absmiddle"></a> Siv3D Package Installer</h2>
+
 | Platform | Version | Last Update | System Requirements |
 |:---------------:|:---------------:|:-------------:|:------------------------------|
-| Windows | <a href="http://siv3d.jp/downloads/Siv3D/latest/Siv3D(August2016v2)Installer.exe">:arrow_down: August 2016 v2</a> | 2016.9.14 | Windows 7 SP1 / 8.1 / 10<br>Visual C++ 2015 Update 3 |
-管理者権限が不要な手動セットアップ Package や旧バージョンは [こちら](https://github.com/Siv3D/Reference-JP/wiki/ダウンロードとインストール(手動セットアップ))
+| Windows | <a href="http://siv3d.jp/downloads/Siv3D/latest/Siv3D(August2016v2)Installer.exe">:arrow_down: August 2016 v2</a> | 2016.9.14 | Windows 7 SP1 / 8.1 / 10<br><a href="https://www.visualstudio.com/ja/post-download-vs/?sku=xdesk&clcid=0x411&telem=ga">Visual C++ 2015 Update 3</a> (※) |
+
 
 ## 1. Install Siv3D
 - Run Siv3D Package Installer  
